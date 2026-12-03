@@ -679,6 +679,7 @@ A curated list of awesome Kotlin frameworks, libraries, documents and other reso
 - [detekt-hint](https://github.com/mkohm/detekt-hint) - Detection of design principle violations as a plugin to detekt.
 - [kotlin-jupyter](https://github.com/Kotlin/kotlin-jupyter) - Kotlin kernel for Jupyter/IPython
 - [StringSwitch](https://stringswitch.com) - Easily convert Android strings.xml format to iOS .strings files and vice versa.
+- [RN2KMP](https://rn2kmp.dev/) - Generates bindings for Kotlin functions and Compose Multiplatform views to migrate existing React Native apps to Kotlin Multiplatform one screen at a time.
 
 ## Resources
 - [Kotlin coding puzzles](https://github.com/igorwojda/kotlin-coding-puzzle) - Set of programming challenges thats helps to improve whiteboard coding and problem-solving skills.
