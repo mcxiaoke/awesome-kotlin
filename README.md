@@ -689,6 +689,7 @@ A curated list of awesome Kotlin frameworks, libraries, documents and other reso
 - [Curated Kotlin Resources](https://hackr.io/tutorials/learn-kotlin)
 - [Kotlin: An Illustrated Guide](https://typealias.com/start/) - An illustrated guide to learning Kotlin..
 - [Composables.com](https://composables.com) – Components for Compose Multiplatform and Jetpack Compose with images and code samples.
+- [AndroidDev Suite](https://github.com/yogirana5557/android-digital-products) - Open-source Kotlin, Coroutines, Jetpack Compose, KMP, and Android interview checklists, cheat sheets, and worked code blueprints.
 
 ## Others
 - [kotlin-for-android-developers-zh](https://wangjiegulu.gitbooks.io/kotlin-for-android-developers-zh/content/)
