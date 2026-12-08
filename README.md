@@ -268,6 +268,7 @@ A curated list of awesome Kotlin frameworks, libraries, documents and other reso
 - [KedditBySteps](https://github.com/juanchosaravia/KedditBySteps) - Small Reddit Android client developed with Kotlin
 - [LastAdapter](https://github.com/nitrico/LastAdapter) - Don't write a RecyclerView adapter again. Not even a ViewHolder!
 - [kotlinx-datetime](https://github.com/Kotlin/kotlinx-datetime) - KotlinX multiplatform date/time library
+- [DateParser Kotlin](https://github.com/Alox1d/dateparser-kotlin) - Offline parsing of English and Russian dates, times, ranges and recurrence for Android, JVM and iOS.
 - [AndroidVeil](https://github.com/skydoves/AndroidVeil) - :performing_arts: An easy, flexible way to implement veil skeletons and shimmering effect for Android.
 - [AceJump](https://github.com/acejump/AceJump) - 🅰️ single character search, select, and jump
 - [slidetoact](https://github.com/cortinico/slidetoact) - A simple 'Slide to Unlock' Material widget for Android, written in Kotlin 📱🎨🦄
