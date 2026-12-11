@@ -621,6 +621,7 @@ A curated list of awesome Kotlin frameworks, libraries, documents and other reso
 - [Using Project Kotlin for Android](https://docs.google.com/document/d/1ReS3ep-hjxWA8kZi0YqDbEhCqTt29hG8P44aA9W0DM8/edit)
 - [Learn Kotlin while developing an Android App](https://medium.com/@juanchosaravia/learn-kotlin-while-developing-an-android-app-introduction-567e21ff9664)
 - [Writing Vaadin WebApps In Kotlin (I~V)](http://mavi.logdown.com/posts/1493627)
+- [Validate CAPTCHA results on a Kotlin backend](https://www.trustcomponent.com/en/products/captcha/integrations/kotlin-captcha)
 
 ## Articles
 - [Early Impressions of Kotlin](http://natpryce.com/articles/000815.html)
